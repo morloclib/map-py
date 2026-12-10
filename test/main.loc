@@ -1,4 +1,4 @@
-module test-map-py (test)
+module map-py.test (test)
 
 import map.test (test)
 import map-py
